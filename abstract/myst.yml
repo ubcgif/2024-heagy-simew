@@ -31,13 +31,9 @@ project:
   #   - Numerical modelling
   #   - Electrical properties
   #   - Magnetic properties
-site:
-  template: article-theme
-  actions:
-    # - title: pdf
-    #   url: ARTICLE-NAME.pdf
-    #   static: true
+  downloads:
     - title: slides
       url: presentation/Inversion-talk-SIMEW.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
